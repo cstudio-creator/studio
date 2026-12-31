@@ -1,78 +1,137 @@
-Language-Objects-0.1.txt
-3:24 PM 23/11/2026
-
-
 Word Layer.-
 
- 
-1.  Plastic Language Concept-   
+ 
 
-Paths Components -  
+1.  Plastic Language Concept-  
 
-Target Words.   
+ 
 
-External Words.    
+Path  Components - 
+ 
 
-          Source - The Senses. 
-          Destination - The I Object or (The Self).    
-
-Internal Words.  
-
-          Source - I Object or (The Self).  
-          Destination -The Senses.  
-
-Path  Components Continued -  
-
-Basic Objects; Object Objects; Basic Feelings; Feeling-Logic Objects; I Object; Senses. 
-
-Path  Components Continued -  
-
-Dynamic Filter -             Nouns         
-
-Filters -                    Nouns, (Common Noun). 
-        -                    Co Nouns  
-        -                    I  Object, (Self).                      
-        -                    Proper Noun 
-        -                    Persona Noun 
-        -                    Adjectives. 
-
-                
-
-Dynamic Filters -           Logic Words  
-
-Filters  -                  Logic Words  
-         -                  Gerunds 
-
- 
-
-Dynamic Filters -           Verbs 
-
-Filters.  -                 Verbs 
-
- 
-
-Dynamic Filters - Indicator Words  
-
-Filters -                   Portal Words 
-        -                   Finite Words  
-
- 
-2. Language Structure Concept.  
+Basic Objects; Object Objects; Basic Feelings; Feeling-Logic Objects; I Object; Senses; Dynamic Filter; Nouns, Logic Words, Verbs + Filters; Target Word.
 
 
-           A. Program - Sentence Reader.  
+Dynamic Filters and Filters in Plastic Language Concept - 
 
-           B. Target Object, Word Banks,  The   
-              Strings. Stand Alone Words. Language        
-              Objects. 
+Dynamic Filter  -            Nouns        
 
-           C. Dynamic Filter's and Filter's.  
+ 
 
- 
- -----------------------------------------------------------------------
- Grammar Layer.  To be written. 
+Filters         -            Nouns, (Common Noun).
 
- Miscellaneous Papers to the Language Manual -  
+                -            Co Nouns 
 
-           Word Families.  
-           Canonical Expressions and Canons.  
+                -            I  Object, (Self).                     
+
+                -            Proper Noun
+   
+                -            Persona Noun
+
+                -            Adjectives.
+
+ 
+
+               
+
+Dynamic Filters  -          Logic Words 
+
+ 
+
+Filters          -          Logic Words 
+
+                 -          Gerunds
+
+ 
+
+ 
+
+Dynamic Filters -           Verbs
+
+Filters.        -           Verbs
+
+ 
+
+
+
+Dynamic Filter and Filter outside of Plastic language Concept - 
+
+
+Dynamic Filter   -         Indicator Words 
+
+ 
+
+Filters          -         Portal Words
+
+                 -         Finite Words 
+
+ 
+
+--------------------------------------------------------------
+
+ 
+
+2. Language Structure Concept. 
+ 
+
+           A. Sentence Structure Definition.
+
+ 
+
+           B. Sentence Structure Components -
+
+               
+
+                Target Word, Word Banks,  Word  
+
+                Strings, (Internal and External).
+
+                Stand  Alone Words - Language       
+
+                Objects.
+
+ 
+
+           C. Program -  Sentence Structure
+
+              Components Reader. 
+
+ 
+
+External Words.   
+
+ 
+
+          Source - The Senses.
+
+          Destination - The I Object or (The Self).   
+
+          Nouns and Logic Words.
+
+ 
+
+Internal Words. 
+
+ 
+
+          Source - I Object or (The Self). 
+
+          Destination -The Senses. 
+
+          Verbs and Indicator Words.
+
+ 
+
+-------------------------------------------------------------
+
+Grammar Layer.  To be written.
+
+ 
+
+Miscellaneous Papers to the Language Manual - 
+
+ 
+
+           Word Families. 
+
+           Canonical Expressions and Canons.  
